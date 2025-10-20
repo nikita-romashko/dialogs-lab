@@ -1,0 +1,51 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="wrap_content"
+    android:orientation="vertical"
+    android:padding="16dp">
+
+    <TextView
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:text="Тест: Выберите травоядных животных"
+        android:textSize="18sp"
+        android:textStyle="bold"
+        android:layout_marginBottom="16dp" />
+
+    <CheckBox
+        android:id="@+id/checkLion"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:text="Лев"
+        android:layout_marginBottom="8dp" />
+
+    <CheckBox
+        android:id="@+id/checkCow"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:text="Корова"
+        android:layout_marginBottom="8dp" />
+
+    <CheckBox
+        android:id="@+id/checkRabbit"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:text="Заяц"
+        android:layout_marginBottom="8dp" />
+
+    <CheckBox
+        android:id="@+id/checkWolf"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:text="Волк"
+        android:layout_marginBottom="8dp" />
+
+    <CheckBox
+        android:id="@+id/checkHorse"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:text="Лошадь"
+        android:layout_marginBottom="8dp" />
+
+</LinearLayout>
